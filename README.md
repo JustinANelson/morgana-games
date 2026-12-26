@@ -4,6 +4,8 @@ Public showcase demo games for **[Morgana Engine](https://github.com/JustinANels
 
 ## Live Demo Servers (Railway)
 
+**Play directly in your browser:** **[https://justinanelson.github.io/morgana-engine/play/](https://justinanelson.github.io/morgana-engine/play/)** (select any of the three games below from the server dropdown).
+
 All three games are hosted on Railway with persistent storage, automatic TLS (`wss://` on port `443`), and live auto-generated game wikis. Servers sleep when idle and wake automatically when you connect.
 
 | Game | Connect Command (`morgana_client`) | Live Game Wiki |
