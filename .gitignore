@@ -1,0 +1,7 @@
+﻿server-data/
+build/
+**/.reload-status.json
+admin-token.txt
+dev-tickets/
+.DS_Store
+Thumbs.db
