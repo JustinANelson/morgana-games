@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-27 (Faceted Ruins)
+
+* **Change**: every map, character and monster is redrawn as a clean faceted diorama: plain matte stone, warm light from the west, violet shadow, and data as the only thing that glows. Rules, numbers and map layouts are unchanged.
+  - **Tilesets 100-189** (`tools/draw_ruins.py`, `tools/ruins/ground.py`, `tools/ruins/props.py`): the eight areas and the plaza keep their places in `game/tilesets.index.json`. Each area has its own stone, ground and one light colour. The Nullgate is now a great broken ring of pale stone.
+  - **Sprites** (`tools/render_folk.py`, `tools/ruins/folk.py`, `tools/ruins/beasts.py`): 44 hero sheets, the townsfolk, the monsters and the objects, still 64 x 64 cells, 4 directions, 23 frames. Name labels follow the new heights (`sprites.uiHeights`).
+  - `scripts/fragment.ps1`: `tilesets` and the new `folk` draw to `build/` only. `artgen`, `heroes`, `monsters` and `objects` are gone, because they would have written the old look over the new one.
+
 ## 2026-12-24 (Own Interface)
 
 * **Change**: the interface this game had inside the engine client now lives in `game.json` `ui`: the companion command wheel, the Menu headings, the minimap's 9-tile sight and Radar Pulse, the zone and fallen texts, and the whole Terminal OS desktop (news, board threads, objectives, mail replies). It plays as before; the engine client no longer carries any of it.

@@ -11,7 +11,7 @@
   "ambientTrackId": "ambient_scifi_hum",
   "weather": "NONE",
   "weatherIntensity": 0.0,
-  "ambientLightHex": "#d2b8c4",
+  "ambientLightHex": "#f6f0f0",
   "isIndoors": true,
   "walls": {
     "faceRows": 1
@@ -25,37 +25,37 @@
   "tiles": {
     "palette": [
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 3,
         "srcTileY": 2
       },
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 4,
         "srcTileY": 2
       },
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 0,
         "srcTileY": 0
       },
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 2,
         "srcTileY": 0
       },
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 1,
         "srcTileY": 2
       },
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 6,
         "srcTileY": 0
       },
       {
-        "tilesetId": 1,
+        "tilesetId": 4,
         "srcTileX": 7,
         "srcTileY": 0
       }

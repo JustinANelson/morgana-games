@@ -11,7 +11,7 @@
   "ambientTrackId": "ambient_scifi_hum",
   "weather": "NONE",
   "weatherIntensity": 0.0,
-  "ambientLightHex": "#d8b496",
+  "ambientLightHex": "#f0e6f0",
   "isIndoors": true,
   "instanced": true,
   "instanceOwner": "PARTY",
@@ -24,7 +24,7 @@
   "tiles": {
     "palette": [
       {
-        "tilesetId": 1,
+        "tilesetId": 3,
         "srcTileX": 0,
         "srcTileY": 0
       }
@@ -54,7 +54,7 @@
     "roomSizeMin": 6,
     "roomSizeMax": 11,
     "floorTile": {
-      "tilesetId": 1,
+      "tilesetId": 3,
       "srcTileX": 1,
       "srcTileY": 0,
       "autotileMode": "NONE",
@@ -64,7 +64,7 @@
       "animationFrameStep": 1
     },
     "wallTile": {
-      "tilesetId": 1,
+      "tilesetId": 3,
       "srcTileX": 3,
       "srcTileY": 2,
       "autotileMode": "NONE",
@@ -74,7 +74,7 @@
       "animationFrameStep": 1
     },
     "wallFaceTile": {
-      "tilesetId": 1,
+      "tilesetId": 3,
       "srcTileX": 4,
       "srcTileY": 1,
       "autotileMode": "NONE",
@@ -86,7 +86,7 @@
     "floorVariants": [
       {
         "tile": {
-          "tilesetId": 1,
+          "tilesetId": 3,
           "srcTileX": 1,
           "srcTileY": 0,
           "autotileMode": "NONE",
@@ -99,7 +99,7 @@
       },
       {
         "tile": {
-          "tilesetId": 1,
+          "tilesetId": 3,
           "srcTileX": 0,
           "srcTileY": 0,
           "autotileMode": "NONE",
@@ -112,7 +112,7 @@
       },
       {
         "tile": {
-          "tilesetId": 1,
+          "tilesetId": 3,
           "srcTileX": 0,
           "srcTileY": 2,
           "autotileMode": "NONE",
@@ -122,12 +122,36 @@
           "animationFrameStep": 1
         },
         "weight": 10
+      }, {
+        "tile": {
+          "tilesetId": 3,
+          "srcTileX": 5,
+          "srcTileY": 2,
+          "autotileMode": "NONE",
+          "animationFrames": 1,
+          "animationSpeedMs": 250,
+          "roofGroupId": 0,
+          "animationFrameStep": 1
+        },
+        "weight": 25
+      }, {
+        "tile": {
+          "tilesetId": 3,
+          "srcTileX": 6,
+          "srcTileY": 2,
+          "autotileMode": "NONE",
+          "animationFrames": 1,
+          "animationSpeedMs": 250,
+          "roofGroupId": 0,
+          "animationFrameStep": 1
+        },
+        "weight": 8
       }
     ],
     "decorations": [
       {
         "tile": {
-          "tilesetId": 1,
+          "tilesetId": 3,
           "srcTileX": 2,
           "srcTileY": 0,
           "autotileMode": "NONE",
@@ -140,7 +164,7 @@
       },
       {
         "tile": {
-          "tilesetId": 1,
+          "tilesetId": 3,
           "srcTileX": 7,
           "srcTileY": 0,
           "autotileMode": "NONE",
@@ -154,7 +178,7 @@
     ],
     "decorationChanceBp": 340,
     "stairsTile": {
-      "tilesetId": 1,
+      "tilesetId": 3,
       "srcTileX": 7,
       "srcTileY": 1,
       "autotileMode": "NONE",

@@ -2,7 +2,7 @@
 
 - **Game ID**: `morgana_scrimmage`
 - **UI Skin**: `tactical`
-- **Sprite Cell**: 48x56
+- **Sprite Cell**: 64x64
 - **Capabilities**: `damage`, `heal`, `inventory`, `teleport`, `status`, `message`, `visual`, `projectile`, `progression`, `vital`, `state`
 
 ## Next Free IDs

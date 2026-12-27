@@ -1,5 +1,13 @@
 # Morgana Scrimmage Changelog
 
+## 0.6.0 — 2026-12-27
+A new look: bright toy robots on clean, coloured decks. Rules, numbers and map layouts are unchanged.
+
+- **Units** (`tools/render_sprites.py`): all marines, crew, drones, turrets, mechs, crates, barrels and consoles are redrawn as chunky toy robots with big helmets and lit eyes. Each class has its own colour and outline: white and orange with a crest, green with long ears, purple with two coils. Cells are 64 x 64 (were 48 x 56).
+- **Decks** (`tools/draw_deck.py`, tilesets 1 to 4): every map has its own floor colour with contrasting walls. Staging Deck: pale blue and cream. Hangar: green and navy. Reactor: violet and orange. Crucible: grey and red. Sector floors mix in light and worn plates.
+- **Light**: wall lamps, pads and lane marks glow (`<id>_glow.png`), and map light is close to white so colours stay true.
+- **Shots and bursts** (`tools/draw_fx.py`): bright cores in coloured light instead of flat shapes.
+
 ## 0.5.0 — 2026-12-25
 Needs a Morgana Engine with `combat.damageTaken`, `tuning.shieldStatusBlocksPercent`, HUD `valueNames` and `world.remove_item` with a slot. An older server refuses this `game.json`.
 
