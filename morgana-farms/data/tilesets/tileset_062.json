@@ -1,0 +1,380 @@
+{
+  "id": 62,
+  "name": "Yard things",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 16,
+      "tags": [
+        "hay_round"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "hay_stack"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 10,
+      "tags": [
+        "barrel"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 20,
+      "tags": [
+        "barrels"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crate"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crate_harvest"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 13,
+      "y": 0,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 21,
+      "tags": [
+        "shipping_bin"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "chest"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 11,
+      "tags": [
+        "fence_ew"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 20,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "fence_ns"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 21,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "standeeBasePx": 7,
+      "tags": [
+        "fence_post"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 22,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 16,
+      "tags": [
+        "sign"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 24,
+      "y": 0,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 21,
+      "tags": [
+        "deed_post"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 27,
+      "y": 0,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 28,
+      "tags": [
+        "notice_board"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 17,
+      "tags": [
+        "lamp_post"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "width": 4,
+      "height": 4,
+      "standeeBasePx": 34,
+      "tags": [
+        "well"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "wagon"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 10,
+      "y": 3,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "tractor"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 14,
+      "y": 3,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 14,
+      "tags": [
+        "flag_red"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 17,
+      "y": 3,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 14,
+      "tags": [
+        "flag_blue"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 20,
+      "y": 3,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 16,
+      "tags": [
+        "scarecrow"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 23,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "standeeBasePx": 5,
+      "tags": [
+        "sprinkler"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 24,
+      "y": 3,
+      "width": 1,
+      "height": 1,
+      "standeeBasePx": 5,
+      "tags": [
+        "sprinkler_gold"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 25,
+      "y": 3,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "farm_stand"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 28,
+      "y": 3,
+      "width": 3,
+      "height": 2,
+      "standeeBasePx": 22,
+      "tags": [
+        "market_counter"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 16,
+      "tags": [
+        "trough"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "beehive"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 20,
+      "tags": [
+        "oven"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "campfire"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "wheelbarrow"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 11,
+      "y": 7,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 28,
+      "tags": [
+        "fountain"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 15,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 12,
+      "tags": [
+        "bench"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 17,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 11,
+      "tags": [
+        "planter"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 19,
+      "y": 7,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 31,
+      "tags": [
+        "livestock_pen"
+      ],
+      "blocks": true
+    }
+  ]
+}

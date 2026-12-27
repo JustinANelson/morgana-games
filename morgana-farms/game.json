@@ -172,8 +172,10 @@
         "party": true,
         "xpOrbs": true,
         "layout": "classic",
-        "camera": "flat",
-        "cameraYawDeg": 0,
+        "camera": "steep",
+        "cameraYawDeg": 45,
+        "cameraPerspective": 15,
+        "backdropHex": "#86C552",
         "cameraLock": false,
         "mapTransition": "fade",
         "nameRangeTiles": 4,
@@ -190,7 +192,7 @@
                 "social"
             ]
         },
-        "zoom": "2x"
+        "zoom": "1.5x"
     },
     "hud": {
         "panels": [
@@ -206,6 +208,28 @@
                 "showOn": "all"
             },
             {
+                "id": "daily",
+                "anchor": "top_left",
+                "x": 8,
+                "y": 126,
+                "direction": "row",
+                "wrap": 0,
+                "spacing": 6,
+                "background": false,
+                "showOn": "all"
+            },
+            {
+                "id": "dock",
+                "anchor": "bottom_right",
+                "x": 12,
+                "y": 12,
+                "direction": "row",
+                "wrap": 0,
+                "spacing": 8,
+                "background": false,
+                "showOn": "desktop"
+            },
+            {
                 "id": "seeds",
                 "anchor": "right",
                 "x": 8,
@@ -214,7 +238,7 @@
                 "wrap": 4,
                 "spacing": 6,
                 "background": false,
-                "showOn": "touch"
+                "showOn": "all"
             },
             {
                 "id": "build",
@@ -237,8 +261,8 @@
                 "icon": 20,
                 "badge": "item:20",
                 "showWhen": "item:20",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Parsnip seeds in the soil in front of you"
             },
@@ -250,8 +274,8 @@
                 "icon": 21,
                 "badge": "item:21",
                 "showWhen": "item:21",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Potato seeds in the soil in front of you"
             },
@@ -263,8 +287,8 @@
                 "icon": 22,
                 "badge": "item:22",
                 "showWhen": "item:22",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Cauliflower seeds in the soil in front of you"
             },
@@ -276,8 +300,8 @@
                 "icon": 23,
                 "badge": "item:23",
                 "showWhen": "item:23",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Strawberry seeds in the soil in front of you"
             },
@@ -289,8 +313,8 @@
                 "icon": 24,
                 "badge": "item:24",
                 "showWhen": "item:24",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Tomato seeds in the soil in front of you"
             },
@@ -302,8 +326,8 @@
                 "icon": 25,
                 "badge": "item:25",
                 "showWhen": "item:25",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Blueberry seeds in the soil in front of you"
             },
@@ -315,8 +339,8 @@
                 "icon": 26,
                 "badge": "item:26",
                 "showWhen": "item:26",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Melon seeds in the soil in front of you"
             },
@@ -328,8 +352,8 @@
                 "icon": 27,
                 "badge": "item:27",
                 "showWhen": "item:27",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Corn seeds in the soil in front of you"
             },
@@ -341,8 +365,8 @@
                 "icon": 28,
                 "badge": "item:28",
                 "showWhen": "item:28",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Pumpkin seeds in the soil in front of you"
             },
@@ -354,8 +378,8 @@
                 "icon": 29,
                 "badge": "item:29",
                 "showWhen": "item:29",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Cranberry seeds in the soil in front of you"
             },
@@ -367,8 +391,8 @@
                 "icon": 30,
                 "badge": "item:30",
                 "showWhen": "item:30",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Yam seeds in the soil in front of you"
             },
@@ -380,8 +404,8 @@
                 "icon": 31,
                 "badge": "item:31",
                 "showWhen": "item:31",
-                "width": 52,
-                "height": 52,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Sow Eggplant seeds in the soil in front of you"
             },
@@ -393,8 +417,8 @@
                 "icon": 60,
                 "badge": "item:60",
                 "showWhen": "item:60",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Homestead Deed on Homestead Row to claim a lot"
             },
@@ -406,8 +430,8 @@
                 "icon": 61,
                 "badge": "item:61",
                 "showWhen": "item:61",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place a Wooden Fence in front of you"
             },
@@ -419,8 +443,8 @@
                 "icon": 62,
                 "badge": "item:62",
                 "showWhen": "item:62",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place a Farm Chest in front of you"
             },
@@ -432,8 +456,8 @@
                 "icon": 63,
                 "badge": "item:63",
                 "showWhen": "item:63",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place a Scarecrow in front of you"
             },
@@ -445,8 +469,8 @@
                 "icon": 64,
                 "badge": "item:64",
                 "showWhen": "item:64",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place a Sprinkler (waters 8 adjacent tiles each dawn)"
             },
@@ -458,32 +482,32 @@
                 "icon": 65,
                 "badge": "item:65",
                 "showWhen": "item:65",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place a Roadside Farmstand to sell goods to passing neighbours"
             },
             {
                 "id": "journal_btn",
-                "panel": "almanac",
+                "panel": "daily",
                 "label": "Journal",
                 "action": "command:/journal",
-                "width": 110,
-                "height": 28,
+                "width": 56,
+                "height": 58,
                 "shape": "rect",
-                "color": "#ca8a04",
-                "tooltip": "Open Thistledown Journal (Gazette, Requests, Villagers, Ranch, Festivals, Farmhand)"
+                "tooltip": "Open Thistledown Journal (Gazette, Requests, Villagers, Ranch, Festivals, Farmhand)",
+                "icon": 900
             },
             {
                 "id": "neighbours_btn",
-                "panel": "almanac",
-                "label": "Neighbours",
+                "panel": "daily",
+                "label": "Visit",
                 "action": "command:/neighbours",
-                "width": 110,
-                "height": 26,
+                "width": 56,
+                "height": 58,
                 "shape": "rect",
-                "color": "#16a34a",
-                "tooltip": "Visit neighbours' farms, help water crops, send daily gifts & emotes (/neighbours)"
+                "tooltip": "Visit neighbours' farms, help water crops, send daily gifts & emotes (/neighbours)",
+                "icon": 901
             },
             {
                 "id": "place_79",
@@ -493,8 +517,8 @@
                 "icon": 79,
                 "badge": "item:79",
                 "showWhen": "item:79",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Coop in front of you"
             },
@@ -506,8 +530,8 @@
                 "icon": 80,
                 "badge": "item:80",
                 "showWhen": "item:80",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Barn in front of you"
             },
@@ -519,8 +543,8 @@
                 "icon": 90,
                 "badge": "item:90",
                 "showWhen": "item:90",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Jar in front of you"
             },
@@ -532,8 +556,8 @@
                 "icon": 91,
                 "badge": "item:91",
                 "showWhen": "item:91",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Press in front of you"
             },
@@ -545,8 +569,8 @@
                 "icon": 92,
                 "badge": "item:92",
                 "showWhen": "item:92",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Loom in front of you"
             },
@@ -558,8 +582,8 @@
                 "icon": 113,
                 "badge": "item:113",
                 "showWhen": "item:113",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place House in front of you"
             },
@@ -571,8 +595,8 @@
                 "icon": 124,
                 "badge": "item:124",
                 "showWhen": "item:124",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place Stove in front of you"
             },
@@ -584,23 +608,57 @@
                 "icon": 136,
                 "badge": "item:136",
                 "showWhen": "item:136",
-                "width": 48,
-                "height": 48,
+                "width": 54,
+                "height": 56,
                 "shape": "round",
                 "tooltip": "Place QSprk in front of you"
             },
             {
                 "id": "guide_btn",
-                "panel": "almanac",
+                "panel": "daily",
                 "label": "Guide",
                 "action": "command:/guide",
-                "width": 150,
-                "height": 24,
-                "tooltip": "Open the First Week Starter Checklist (/guide)."
+                "width": 56,
+                "height": 58,
+                "tooltip": "Open the First Week Starter Checklist (/guide).",
+                "icon": 902,
+                "shape": "rect"
+            },
+            {
+                "id": "menu_btn",
+                "panel": "daily",
+                "label": "Menu",
+                "action": "open:menu",
+                "icon": 905,
+                "width": 56,
+                "height": 58,
+                "tooltip": "Options, controls and everything else"
+            },
+            {
+                "id": "dock_bag",
+                "panel": "dock",
+                "label": "Bag",
+                "action": "open:inventory",
+                "icon": 903,
+                "width": 66,
+                "height": 70,
+                "tooltip": "What you carry [I]"
+            },
+            {
+                "id": "dock_farmer",
+                "panel": "dock",
+                "label": "Farmer",
+                "action": "open:character",
+                "icon": 904,
+                "width": 66,
+                "height": 70,
+                "tooltip": "You and what you wear [P]"
             }
         ],
         "hide": [
-            "status"
+            "status",
+            "menu_dock",
+            "menu_button"
         ],
         "readouts": [
             {
@@ -650,26 +708,6 @@
                 "height": 18,
                 "color": "#FDE047",
                 "tooltip": "Valley Collection discoveries (/collection or Journal)."
-            },
-            {
-                "id": "starter_goal",
-                "panel": "almanac",
-                "source": "var:starter_step",
-                "label": "Goal: ",
-                "style": "text",
-                "width": 170,
-                "height": 18,
-                "color": "#86EFAC",
-                "showWhen": "var:starter_step<6",
-                "valueNames": [
-                    "1. Talk to Barnaby/Maud",
-                    "2. Go East -> Use Deed",
-                    "3. Till & Plant a Seed",
-                    "4. Water Your Crop",
-                    "5. Ship / Greenhouse",
-                    "6. Help a Villager"
-                ],
-                "tooltip": "Your next step in the First Week Starter Guide (/guide)."
             }
         ]
     },
@@ -689,9 +727,7 @@
         },
         "anchor": "bottom_center",
         "paperdollingV2": true,
-        "scales": {
-            "15": 0.78
-        },
+        "scales": {},
         "uiHeights": {
             "1": 52,
             "2": 52,
@@ -703,7 +739,7 @@
             "8": 24,
             "9": 44,
             "10": 42,
-            "15": 34,
+            "15": 44,
             "16": 40
         }
     },
@@ -731,6 +767,12 @@
     "onboarding": {
         "defaults": false,
         "tips": [
+            {
+                "id": "welcome",
+                "trigger": "WELCOME",
+                "title": "Welcome Home to Thistledown!",
+                "text": "Say hi to Barnaby & Elder Maud in the Square, then head east to Homestead Row! Follow the glowing tile highlight to till with your hoe, plant your seeds, water them, and harvest whenever a golden ! bubble pops up. Type /welcome anytime for your starter guide."
+            },
             {
                 "id": "ship",
                 "trigger": "LEVEL",
@@ -818,8 +860,8 @@
                 "tags": [
                     "soil"
                 ],
-                "spriteTilesetId": 95,
-                "spriteTileX": 6,
+                "spriteTilesetId": 66,
+                "spriteTileX": 2,
                 "spriteTileY": 0
             },
             {
@@ -830,8 +872,8 @@
                 "tags": [
                     "shipping"
                 ],
-                "spriteTilesetId": 107,
-                "spriteTileX": 1,
+                "spriteTilesetId": 62,
+                "spriteTileX": 13,
                 "spriteTileY": 0
             },
             {
@@ -843,8 +885,8 @@
                     "claim",
                     "homestead"
                 ],
-                "spriteTilesetId": 91,
-                "spriteTileX": 0,
+                "spriteTilesetId": 62,
+                "spriteTileX": 24,
                 "spriteTileY": 0
             },
             {
@@ -856,8 +898,8 @@
                     "fence",
                     "homestead"
                 ],
-                "spriteTilesetId": 91,
-                "spriteTileX": 1,
+                "spriteTilesetId": 62,
+                "spriteTileX": 18,
                 "spriteTileY": 0
             },
             {
@@ -869,8 +911,8 @@
                     "chest",
                     "homestead"
                 ],
-                "spriteTilesetId": 91,
-                "spriteTileX": 2,
+                "spriteTilesetId": 62,
+                "spriteTileX": 16,
                 "spriteTileY": 0
             },
             {
@@ -882,9 +924,9 @@
                     "scarecrow",
                     "homestead"
                 ],
-                "spriteTilesetId": 91,
-                "spriteTileX": 3,
-                "spriteTileY": 0
+                "spriteTilesetId": 62,
+                "spriteTileX": 20,
+                "spriteTileY": 3
             },
             {
                 "id": "sprinkler",
@@ -895,9 +937,9 @@
                     "sprinkler",
                     "homestead"
                 ],
-                "spriteTilesetId": 91,
-                "spriteTileX": 4,
-                "spriteTileY": 0
+                "spriteTilesetId": 62,
+                "spriteTileX": 23,
+                "spriteTileY": 3
             },
             {
                 "id": "farm_stand",
@@ -908,9 +950,9 @@
                     "stand",
                     "homestead"
                 ],
-                "spriteTilesetId": 91,
-                "spriteTileX": 5,
-                "spriteTileY": 0
+                "spriteTilesetId": 62,
+                "spriteTileX": 25,
+                "spriteTileY": 3
             },
             {
                 "id": "bridge_fund",
@@ -920,8 +962,8 @@
                 "tags": [
                     "fund"
                 ],
-                "spriteTilesetId": 107,
-                "spriteTileX": 1,
+                "spriteTilesetId": 62,
+                "spriteTileX": 9,
                 "spriteTileY": 0
             },
             {
@@ -932,8 +974,8 @@
                 "tags": [
                     "board"
                 ],
-                "spriteTilesetId": 92,
-                "spriteTileX": 0,
+                "spriteTilesetId": 62,
+                "spriteTileX": 27,
                 "spriteTileY": 0
             },
             {
@@ -944,8 +986,8 @@
                 "tags": [
                     "fund"
                 ],
-                "spriteTilesetId": 107,
-                "spriteTileX": 1,
+                "spriteTilesetId": 62,
+                "spriteTileX": 9,
                 "spriteTileY": 0
             },
             {
@@ -956,17 +998,17 @@
                 "tags": [
                     "market"
                 ],
-                "spriteTilesetId": 92,
-                "spriteTileX": 1,
-                "spriteTileY": 0
+                "spriteTilesetId": 62,
+                "spriteTileX": 28,
+                "spriteTileY": 3
             },
             {
                 "id": "coop",
                 "name": "Chicken Coop",
                 "blocksMovement": true,
                 "maxHp": 500,
-                "spriteTilesetId": 93,
-                "spriteTileX": 0,
+                "spriteTilesetId": 63,
+                "spriteTileX": 5,
                 "spriteTileY": 0,
                 "tags": [
                     "animal_home"
@@ -977,8 +1019,8 @@
                 "name": "Barn",
                 "blocksMovement": true,
                 "maxHp": 800,
-                "spriteTilesetId": 93,
-                "spriteTileX": 1,
+                "spriteTilesetId": 63,
+                "spriteTileX": 0,
                 "spriteTileY": 0,
                 "tags": [
                     "animal_home"
@@ -989,24 +1031,24 @@
                 "name": "Preserves Jar",
                 "blocksMovement": true,
                 "maxHp": 300,
-                "spriteTilesetId": 93,
-                "spriteTileX": 2,
-                "spriteTileY": 0,
+                "spriteTilesetId": 63,
+                "spriteTileX": 9,
+                "spriteTileY": 6,
                 "tags": [
                     "machine"
                 ],
                 "looks": [
                     {
                         "id": "working",
-                        "spriteTilesetId": 93,
-                        "spriteTileX": 3,
-                        "spriteTileY": 0
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 11,
+                        "spriteTileY": 6
                     },
                     {
                         "id": "ready",
-                        "spriteTilesetId": 93,
-                        "spriteTileX": 4,
-                        "spriteTileY": 0
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 13,
+                        "spriteTileY": 6
                     }
                 ]
             },
@@ -1015,24 +1057,24 @@
                 "name": "Cheese Press",
                 "blocksMovement": true,
                 "maxHp": 300,
-                "spriteTilesetId": 93,
-                "spriteTileX": 5,
-                "spriteTileY": 0,
+                "spriteTilesetId": 63,
+                "spriteTileX": 15,
+                "spriteTileY": 6,
                 "tags": [
                     "machine"
                 ],
                 "looks": [
                     {
                         "id": "working",
-                        "spriteTilesetId": 93,
-                        "spriteTileX": 6,
-                        "spriteTileY": 0
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 17,
+                        "spriteTileY": 6
                     },
                     {
                         "id": "ready",
-                        "spriteTilesetId": 93,
-                        "spriteTileX": 7,
-                        "spriteTileY": 0
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 19,
+                        "spriteTileY": 6
                     }
                 ]
             },
@@ -1041,24 +1083,24 @@
                 "name": "Loom",
                 "blocksMovement": true,
                 "maxHp": 300,
-                "spriteTilesetId": 93,
-                "spriteTileX": 8,
-                "spriteTileY": 0,
+                "spriteTilesetId": 63,
+                "spriteTileX": 21,
+                "spriteTileY": 6,
                 "tags": [
                     "machine"
                 ],
                 "looks": [
                     {
                         "id": "working",
-                        "spriteTilesetId": 93,
-                        "spriteTileX": 9,
-                        "spriteTileY": 0
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 23,
+                        "spriteTileY": 6
                     },
                     {
                         "id": "ready",
-                        "spriteTilesetId": 93,
-                        "spriteTileX": 10,
-                        "spriteTileY": 0
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 25,
+                        "spriteTileY": 6
                     }
                 ]
             },
@@ -1067,8 +1109,8 @@
                 "name": "Millbrook Livestock",
                 "blocksMovement": true,
                 "maxHp": 100,
-                "spriteTilesetId": 93,
-                "spriteTileX": 11,
+                "spriteTilesetId": 62,
+                "spriteTileX": 27,
                 "spriteTileY": 0
             },
             {
@@ -1076,20 +1118,20 @@
                 "name": "Farmhouse",
                 "blocksMovement": true,
                 "maxHp": 200,
-                "spriteTilesetId": 94,
-                "spriteTileX": 0,
+                "spriteTilesetId": 63,
+                "spriteTileX": 13,
                 "spriteTileY": 0,
                 "looks": [
                     {
                         "id": "tier2",
-                        "spriteTilesetId": 94,
-                        "spriteTileX": 1,
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 8,
                         "spriteTileY": 0
                     },
                     {
                         "id": "tier3",
-                        "spriteTilesetId": 94,
-                        "spriteTileX": 2,
+                        "spriteTilesetId": 63,
+                        "spriteTileX": 18,
                         "spriteTileY": 0
                     }
                 ]
@@ -1099,8 +1141,8 @@
                 "name": "Welcome Doormat",
                 "blocksMovement": false,
                 "maxHp": 100,
-                "spriteTilesetId": 94,
-                "spriteTileX": 3,
+                "spriteTilesetId": 68,
+                "spriteTileX": 0,
                 "spriteTileY": 0
             },
             {
@@ -1108,35 +1150,35 @@
                 "name": "Oak Bed",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 4,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 27,
+                "spriteTileY": 6
             },
             {
                 "id": "furn_table",
                 "name": "Farmhouse Table",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 5,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 29,
+                "spriteTileY": 6
             },
             {
                 "id": "furn_chair",
                 "name": "Wooden Chair",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 6,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 31,
+                "spriteTileY": 6
             },
             {
                 "id": "furn_rug",
                 "name": "Woven Rug",
                 "blocksMovement": false,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 7,
+                "spriteTilesetId": 68,
+                "spriteTileX": 1,
                 "spriteTileY": 0
             },
             {
@@ -1144,35 +1186,35 @@
                 "name": "Brass Lamp",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 8,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 0,
+                "spriteTileY": 10
             },
             {
                 "id": "furn_plant",
                 "name": "Potted Fern",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 9,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 2,
+                "spriteTileY": 10
             },
             {
                 "id": "furn_bookshelf",
                 "name": "Oak Bookshelf",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 10,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 4,
+                "spriteTileY": 10
             },
             {
                 "id": "furn_hearth_rug",
                 "name": "Hearth Rug",
                 "blocksMovement": false,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 11,
+                "spriteTilesetId": 68,
+                "spriteTileX": 2,
                 "spriteTileY": 0
             },
             {
@@ -1180,53 +1222,53 @@
                 "name": "Wall Clock",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 12,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 7,
+                "spriteTileY": 10
             },
             {
                 "id": "furn_vase",
                 "name": "Flower Vase",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 94,
-                "spriteTileX": 13,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 9,
+                "spriteTileY": 10
             },
             {
                 "id": "furn_stove",
                 "name": "Kitchen Stove",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 95,
-                "spriteTileX": 0,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 11,
+                "spriteTileY": 10
             },
             {
                 "id": "furn_trophy",
                 "name": "Festival Trophy",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 95,
-                "spriteTileX": 1,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 13,
+                "spriteTileY": 10
             },
             {
                 "id": "quality_sprinkler",
                 "name": "Quality Sprinkler",
                 "blocksMovement": true,
                 "maxHp": 50,
-                "spriteTilesetId": 95,
-                "spriteTileX": 2,
-                "spriteTileY": 0
+                "spriteTilesetId": 62,
+                "spriteTileX": 24,
+                "spriteTileY": 3
             },
             {
                 "id": "old_mill",
                 "name": "The Old Mill",
                 "blocksMovement": true,
                 "maxHp": 200,
-                "spriteTilesetId": 95,
-                "spriteTileX": 3,
+                "spriteTilesetId": 63,
+                "spriteTileX": 24,
                 "spriteTileY": 0
             },
             {
@@ -1234,17 +1276,17 @@
                 "name": "Festival Booth",
                 "blocksMovement": true,
                 "maxHp": 200,
-                "spriteTilesetId": 95,
-                "spriteTileX": 4,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 5,
+                "spriteTileY": 6
             },
             {
                 "id": "mine_gate",
                 "name": "Old Mine Entrance",
                 "blocksMovement": true,
                 "maxHp": 200,
-                "spriteTilesetId": 95,
-                "spriteTileX": 5,
+                "spriteTilesetId": 63,
+                "spriteTileX": 28,
                 "spriteTileY": 0
             },
             {
@@ -1255,8 +1297,8 @@
                 "tags": [
                     "signpost"
                 ],
-                "spriteTilesetId": 95,
-                "spriteTileX": 7,
+                "spriteTilesetId": 62,
+                "spriteTileX": 22,
                 "spriteTileY": 0
             },
             {
@@ -1267,9 +1309,9 @@
                 "tags": [
                     "greenhouse"
                 ],
-                "spriteTilesetId": 95,
-                "spriteTileX": 8,
-                "spriteTileY": 0
+                "spriteTilesetId": 63,
+                "spriteTileX": 0,
+                "spriteTileY": 6
             }
         ]
     },
@@ -1673,29 +1715,29 @@
                     {
                         "name": "Seed",
                         "durationTicks": 72000,
-                        "tilesetId": 90,
+                        "tilesetId": 67,
                         "tileX": 0,
                         "tileY": 0
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 72000,
-                        "tilesetId": 90,
-                        "tileX": 1,
+                        "tilesetId": 67,
+                        "tileX": 2,
                         "tileY": 0
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 2,
+                        "tilesetId": 67,
+                        "tileX": 4,
                         "tileY": 0
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
+                        "tilesetId": 67,
+                        "tileX": 6,
                         "tileY": 0
                     }
                 ],
@@ -1711,8 +1753,8 @@
                 "regrowToStage": -1,
                 "xpReward": 6,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
+                    "tilesetId": 67,
+                    "tileX": 8,
                     "tileY": 0
                 },
                 "silverProduceItemId": 148,
@@ -1731,30 +1773,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 1
+                        "tilesetId": 67,
+                        "tileX": 10,
+                        "tileY": 0
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 1
+                        "tilesetId": 67,
+                        "tileX": 12,
+                        "tileY": 0
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 1
+                        "tilesetId": 67,
+                        "tileX": 14,
+                        "tileY": 0
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 1
+                        "tilesetId": 67,
+                        "tileX": 16,
+                        "tileY": 0
                     }
                 ],
                 "seasons": [
@@ -1767,9 +1809,9 @@
                 "regrowToStage": -1,
                 "xpReward": 9,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 1
+                    "tilesetId": 67,
+                    "tileX": 18,
+                    "tileY": 0
                 }
             },
             {
@@ -1783,30 +1825,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 2
+                        "tilesetId": 67,
+                        "tileX": 20,
+                        "tileY": 0
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 2
+                        "tilesetId": 67,
+                        "tileX": 22,
+                        "tileY": 0
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 2
+                        "tilesetId": 67,
+                        "tileX": 24,
+                        "tileY": 0
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 2
+                        "tilesetId": 67,
+                        "tileX": 26,
+                        "tileY": 0
                     }
                 ],
                 "seasons": [
@@ -1819,9 +1861,9 @@
                 "regrowToStage": -1,
                 "xpReward": 18,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 2
+                    "tilesetId": 67,
+                    "tileX": 28,
+                    "tileY": 0
                 }
             },
             {
@@ -1835,30 +1877,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 3
+                        "tilesetId": 67,
+                        "tileX": 30,
+                        "tileY": 0
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 3
+                        "tilesetId": 67,
+                        "tileX": 0,
+                        "tileY": 2
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
+                        "tilesetId": 67,
                         "tileX": 2,
-                        "tileY": 3
+                        "tileY": 2
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 3
+                        "tilesetId": 67,
+                        "tileX": 4,
+                        "tileY": 2
                     }
                 ],
                 "seasons": [
@@ -1871,9 +1913,9 @@
                 "regrowToStage": 2,
                 "xpReward": 12,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 3
+                    "tilesetId": 67,
+                    "tileX": 6,
+                    "tileY": 2
                 },
                 "silverProduceItemId": 150,
                 "goldProduceItemId": 151,
@@ -1891,30 +1933,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 4
+                        "tilesetId": 67,
+                        "tileX": 8,
+                        "tileY": 2
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 4
+                        "tilesetId": 67,
+                        "tileX": 10,
+                        "tileY": 2
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 4
+                        "tilesetId": 67,
+                        "tileX": 12,
+                        "tileY": 2
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 4
+                        "tilesetId": 67,
+                        "tileX": 14,
+                        "tileY": 2
                     }
                 ],
                 "seasons": [
@@ -1927,9 +1969,9 @@
                 "regrowToStage": 2,
                 "xpReward": 10,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 4
+                    "tilesetId": 67,
+                    "tileX": 16,
+                    "tileY": 2
                 }
             },
             {
@@ -1943,30 +1985,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 5
+                        "tilesetId": 67,
+                        "tileX": 18,
+                        "tileY": 2
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 360000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 5
+                        "tilesetId": 67,
+                        "tileX": 20,
+                        "tileY": 2
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 5
+                        "tilesetId": 67,
+                        "tileX": 22,
+                        "tileY": 2
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 5
+                        "tilesetId": 67,
+                        "tileX": 24,
+                        "tileY": 2
                     }
                 ],
                 "seasons": [
@@ -1979,9 +2021,9 @@
                 "regrowToStage": 2,
                 "xpReward": 14,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 5
+                    "tilesetId": 67,
+                    "tileX": 26,
+                    "tileY": 2
                 }
             },
             {
@@ -1995,30 +2037,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 6
+                        "tilesetId": 67,
+                        "tileX": 28,
+                        "tileY": 2
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 6
+                        "tilesetId": 67,
+                        "tileX": 30,
+                        "tileY": 2
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 360000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 6
+                        "tilesetId": 67,
+                        "tileX": 0,
+                        "tileY": 4
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 6
+                        "tilesetId": 67,
+                        "tileX": 2,
+                        "tileY": 4
                     }
                 ],
                 "seasons": [
@@ -2031,9 +2073,9 @@
                 "regrowToStage": -1,
                 "xpReward": 22,
                 "witheredSprite": {
-                    "tilesetId": 90,
+                    "tilesetId": 67,
                     "tileX": 4,
-                    "tileY": 6
+                    "tileY": 4
                 },
                 "silverProduceItemId": 152,
                 "goldProduceItemId": 153,
@@ -2051,30 +2093,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 7
+                        "tilesetId": 67,
+                        "tileX": 6,
+                        "tileY": 4
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 432000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 7
+                        "tilesetId": 67,
+                        "tileX": 8,
+                        "tileY": 4
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 7
+                        "tilesetId": 67,
+                        "tileX": 10,
+                        "tileY": 4
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 7
+                        "tilesetId": 67,
+                        "tileX": 12,
+                        "tileY": 4
                     }
                 ],
                 "seasons": [
@@ -2088,9 +2130,9 @@
                 "regrowToStage": 2,
                 "xpReward": 14,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 7
+                    "tilesetId": 67,
+                    "tileX": 14,
+                    "tileY": 4
                 }
             },
             {
@@ -2104,30 +2146,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 8
+                        "tilesetId": 67,
+                        "tileX": 16,
+                        "tileY": 4
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 8
+                        "tilesetId": 67,
+                        "tileX": 18,
+                        "tileY": 4
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 432000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 8
+                        "tilesetId": 67,
+                        "tileX": 20,
+                        "tileY": 4
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 8
+                        "tilesetId": 67,
+                        "tileX": 22,
+                        "tileY": 4
                     }
                 ],
                 "seasons": [
@@ -2140,9 +2182,9 @@
                 "regrowToStage": -1,
                 "xpReward": 26,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 8
+                    "tilesetId": 67,
+                    "tileX": 24,
+                    "tileY": 4
                 },
                 "silverProduceItemId": 154,
                 "goldProduceItemId": 155,
@@ -2160,30 +2202,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 9
+                        "tilesetId": 67,
+                        "tileX": 26,
+                        "tileY": 4
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 9
+                        "tilesetId": 67,
+                        "tileX": 28,
+                        "tileY": 4
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 360000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 9
+                        "tilesetId": 67,
+                        "tileX": 30,
+                        "tileY": 4
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 9
+                        "tilesetId": 67,
+                        "tileX": 0,
+                        "tileY": 6
                     }
                 ],
                 "seasons": [
@@ -2196,9 +2238,9 @@
                 "regrowToStage": 2,
                 "xpReward": 12,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 9
+                    "tilesetId": 67,
+                    "tileX": 2,
+                    "tileY": 6
                 }
             },
             {
@@ -2212,30 +2254,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 10
+                        "tilesetId": 67,
+                        "tileX": 4,
+                        "tileY": 6
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 216000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 10
+                        "tilesetId": 67,
+                        "tileX": 6,
+                        "tileY": 6
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 288000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 10
+                        "tilesetId": 67,
+                        "tileX": 8,
+                        "tileY": 6
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 10
+                        "tilesetId": 67,
+                        "tileX": 10,
+                        "tileY": 6
                     }
                 ],
                 "seasons": [
@@ -2248,9 +2290,9 @@
                 "regrowToStage": -1,
                 "xpReward": 15,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 10
+                    "tilesetId": 67,
+                    "tileX": 12,
+                    "tileY": 6
                 }
             },
             {
@@ -2264,30 +2306,30 @@
                     {
                         "name": "Seed",
                         "durationTicks": 72000,
-                        "tilesetId": 90,
-                        "tileX": 0,
-                        "tileY": 11
+                        "tilesetId": 67,
+                        "tileX": 14,
+                        "tileY": 6
                     },
                     {
                         "name": "Sprout",
                         "durationTicks": 144000,
-                        "tilesetId": 90,
-                        "tileX": 1,
-                        "tileY": 11
+                        "tilesetId": 67,
+                        "tileX": 16,
+                        "tileY": 6
                     },
                     {
                         "name": "Growing",
                         "durationTicks": 360000,
-                        "tilesetId": 90,
-                        "tileX": 2,
-                        "tileY": 11
+                        "tilesetId": 67,
+                        "tileX": 18,
+                        "tileY": 6
                     },
                     {
                         "name": "Ripe",
                         "durationTicks": 0,
-                        "tilesetId": 90,
-                        "tileX": 3,
-                        "tileY": 11
+                        "tilesetId": 67,
+                        "tileX": 20,
+                        "tileY": 6
                     }
                 ],
                 "seasons": [
@@ -2300,9 +2342,9 @@
                 "regrowToStage": 2,
                 "xpReward": 8,
                 "witheredSprite": {
-                    "tilesetId": 90,
-                    "tileX": 4,
-                    "tileY": 11
+                    "tilesetId": 67,
+                    "tileX": 22,
+                    "tileY": 6
                 }
             }
         ],
@@ -2803,7 +2845,7 @@
                 "width": 3,
                 "height": 2,
                 "hideTilesets": [
-                    106
+                    66
                 ],
                 "blocked": true
             },
@@ -2815,10 +2857,10 @@
                 "width": 3,
                 "height": 1,
                 "cover": {
-                    "layer": "MASK_2",
-                    "tilesetId": 107,
-                    "srcTileX": 1,
-                    "srcTileY": 1
+                    "layer": "FRINGE_1",
+                    "tilesetId": 62,
+                    "srcTileX": 18,
+                    "srcTileY": 0
                 },
                 "blocked": true
             },

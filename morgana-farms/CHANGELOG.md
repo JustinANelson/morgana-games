@@ -1,5 +1,18 @@
 # Morgana Farms changelog
 
+## 2026-12-26: New rugs and mine
+- **Rugs (`assets/tilesets/68.png`, `game.json` `worldObjects`)**: the doormat, Woven Rug and Hearth Rug are redrawn; the Hearth Rug is round, like its bag icon.
+- **The Old Mine (`data/maps/map_008.json`, `data/tilesets/tileset_068.json`)**: faceted earth floor in four variants with scattered pebbles and moss, cut-stone wall faces and violet rock tops. Room sizes, monsters, ore and exits are as before.
+- **Tools (`tools/art/draw_grounds.py`)**: also draws sheet 68.
+
+## 2026-12-26: Low-poly cozy makeover
+Needs Morgana Engine `f5ba4788` or later (standees, `ui.cameraPerspective`, `ui.backdropHex`, the light cozy skin).
+- **Camera (`game.json`)**: a 45 degree isometric view (`camera: steep`, `cameraYawDeg: 45`, `cameraPerspective: 15`, `zoom: 1.5x`) over a meadow-green backdrop. Players who chose their own camera or zoom keep it.
+- **World (`assets/tilesets/60..67.png`, `data/tilesets/tileset_060..067.json`, `data/maps/map_001..009.json`)**: new grounds, and faceted trees, buildings, fences, yard things, machines, furniture and crops (12 crops, 5 stages) as standees. The nine maps use them; rooms have walls and windows. Warps, claimable land and quest places are where they were.
+- **People (`assets/sprites/2..16.png`, `assets/paperdolls/100..120.png`)**: villagers, farm animals and the mine's slime, bat and beetle, plus the player's body, eyes, hair, clothes and hat, all from one set of models. Every saved appearance choice still works.
+- **Icons and HUD (`assets/icons`, `game.json` `hud`)**: 76 new icons, big icon cards for Journal, Visit, Guide, Menu, Bag and Farmer, and seed buttons on every screen size.
+- **Tools (`tools/art`)**: `draw_grounds.py`, `pack_standees.py`, `install_icons.py` and `install_folk.py` bring in pictures made with AssetForge (`forge cozy`, `cozy-folk`, `cozy-hero`, and RD Flow for icons and repainting). Each writes only the files it lists.
+
 ## 2026-12-24: Multi-Tile FarmProps Pack & Cozy Village Dressing (Maps 1, 2, 4)
 - **Append-only `03_farm.json` AssetForge pack (`art-specs/03_farm.json`, `art-specs/order.txt`, `assets/tilesets/125.png`, `assets/tilesets/127.png`, `tilesets.index.json`)**: generated all 8 multi-tile `FarmProps` structures (`farm_house_small` 4×3, `farm_house_large` 5×4, `farm_barn` 5×4, `farm_silo` 2×4, `farm_windmill` 3×5, `farm_bakery_oven` 2×2, `farm_livestock_pen` 4×3, `farm_fishing_pier` 3×3) plus `farm_wildflowers`, `farm_rose_bush`, and `farm_sun_bush` under owned tileset IDs `120+` without shifting existing `100..118` indices.
 - **Thistledown Square (`data/maps/map_001.json`)**: placed outdoor `farm_bakery_oven` beside Hazel's shop, `farm_house_large` framing the SW lawn, `farm_house_small` on the east green, `farm_fishing_pier` on Wren's pond, plus wooden fences, rose/sunflower/berry bushes, and 34 walkable wildflowers & tufts.

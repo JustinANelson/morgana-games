@@ -1,0 +1,606 @@
+{
+  "id": 67,
+  "name": "Crops",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_parsnip_seed"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_parsnip_sprout"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 13,
+      "tags": [
+        "crop_parsnip_growing"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crop_parsnip_ripe"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_parsnip_withered"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_potato_seed"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_potato_sprout"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_potato_growing"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "crop_potato_ripe"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_potato_withered"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_cauliflower_seed"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_cauliflower_sprout"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "crop_cauliflower_growing"
+      ]
+    },
+    {
+      "x": 26,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crop_cauliflower_ripe"
+      ]
+    },
+    {
+      "x": 28,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_cauliflower_withered"
+      ]
+    },
+    {
+      "x": 30,
+      "y": 0,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_strawberry_seed"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_strawberry_sprout"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_strawberry_growing"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_strawberry_ripe"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_strawberry_withered"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_tomato_seed"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_tomato_sprout"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 2,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_tomato_growing"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 2,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crop_tomato_ripe"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_tomato_withered"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_blueberry_seed"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_blueberry_sprout"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_blueberry_growing"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 2,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 13,
+      "tags": [
+        "crop_blueberry_ripe"
+      ]
+    },
+    {
+      "x": 26,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_blueberry_withered"
+      ]
+    },
+    {
+      "x": 28,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_melon_seed"
+      ]
+    },
+    {
+      "x": 30,
+      "y": 2,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_melon_sprout"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_melon_growing"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_melon_ripe"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_melon_withered"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_corn_seed"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_corn_sprout"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "crop_corn_growing"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 17,
+      "tags": [
+        "crop_corn_ripe"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_corn_withered"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_pumpkin_seed"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_pumpkin_sprout"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 8,
+      "tags": [
+        "crop_pumpkin_growing"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 8,
+      "tags": [
+        "crop_pumpkin_ripe"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_pumpkin_withered"
+      ]
+    },
+    {
+      "x": 26,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_cranberry_seed"
+      ]
+    },
+    {
+      "x": 28,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_cranberry_sprout"
+      ]
+    },
+    {
+      "x": 30,
+      "y": 4,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_cranberry_growing"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_cranberry_ripe"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_cranberry_withered"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_yam_seed"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_yam_sprout"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_yam_growing"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 14,
+      "tags": [
+        "crop_yam_ripe"
+      ]
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_yam_withered"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 12,
+      "tags": [
+        "crop_eggplant_seed"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "crop_eggplant_sprout"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 6,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 11,
+      "tags": [
+        "crop_eggplant_growing"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 6,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crop_eggplant_ripe"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 6,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 10,
+      "tags": [
+        "crop_eggplant_withered"
+      ]
+    }
+  ]
+}

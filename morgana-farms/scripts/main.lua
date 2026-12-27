@@ -21,14 +21,18 @@ local function open_welcome(player, world, gifted_label)
         or ((w and w.type == "FOG") and "Misty morning" or "Sunny & mild")
     local basket = SEASON_BASKET[season] or SEASON_BASKET.Spring
     local lines = {
-        season .. " " .. day .. " (" .. weather_name .. ") - Welcome home, " .. (player.name or "neighbour") .. "!",
-        "1. Greet Barnaby or Elder Maud here in Thistledown Square.",
-        "2. Walk east to Homestead Row and use your Homestead Deed.",
-        "3. Till, plant, water, and harvest when a golden ! appears.",
+        "Welcome home, " .. (player.name or "neighbour") .. "! Today is " .. season .. " " .. day .. " - " .. weather_name .. ".",
+        "",
+        "Elder Maud & Barnaby left you a cozy starter guide:",
+        "  1. Say hello to Barnaby the golden farm dog & Elder Maud in the Square.",
+        "  2. Walk east to Homestead Row and use your Deed to claim a farm plot.",
+        "  3. Follow the glowing tile highlight to till, plant, water & harvest!",
+        "",
         basket.tip,
     }
     if gifted_label then
-        lines[#lines + 1] = "Starter gift added: " .. gifted_label .. "."
+        lines[#lines + 1] = ""
+        lines[#lines + 1] = "Welcome Basket added to your bag: " .. gifted_label .. "!"
     end
     world.open_window(player.id, {
         name = WELCOME_WIN,

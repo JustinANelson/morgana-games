@@ -1,0 +1,226 @@
+{
+  "id": 60,
+  "name": "Farm and village buildings",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 9,
+      "height": 7,
+      "standeeBasePx": 76,
+      "tags": [
+        "barn"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "width": 5,
+      "height": 5,
+      "standeeBasePx": 35,
+      "tags": [
+        "silo"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 14,
+      "y": 0,
+      "width": 5,
+      "height": 6,
+      "standeeBasePx": 35,
+      "tags": [
+        "windmill"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "width": 7,
+      "height": 7,
+      "standeeBasePx": 65,
+      "tags": [
+        "farmhouse"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "width": 7,
+      "height": 7,
+      "standeeBasePx": 60,
+      "tags": [
+        "cottage_red"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "width": 7,
+      "height": 7,
+      "standeeBasePx": 60,
+      "tags": [
+        "cottage_teal"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "width": 7,
+      "height": 7,
+      "standeeBasePx": 60,
+      "tags": [
+        "cottage_gold"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 21,
+      "y": 7,
+      "width": 6,
+      "height": 6,
+      "standeeBasePx": 52,
+      "tags": [
+        "cabin"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "height": 7,
+      "standeeBasePx": 66,
+      "tags": [
+        "bakery"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 8,
+      "y": 14,
+      "width": 8,
+      "height": 7,
+      "standeeBasePx": 66,
+      "tags": [
+        "workshop"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 8,
+      "standeeBasePx": 78,
+      "tags": [
+        "inn"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 0,
+      "y": 22,
+      "width": 9,
+      "height": 8,
+      "standeeBasePx": 78,
+      "tags": [
+        "market_hall"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 9,
+      "y": 22,
+      "width": 7,
+      "height": 7,
+      "standeeBasePx": 59,
+      "tags": [
+        "chapel"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 16,
+      "y": 22,
+      "width": 7,
+      "height": 5,
+      "standeeBasePx": 58,
+      "tags": [
+        "greenhouse"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 23,
+      "y": 22,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 38,
+      "tags": [
+        "coop"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 0,
+      "y": 30,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 44,
+      "tags": [
+        "stall_red"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 5,
+      "y": 30,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 44,
+      "tags": [
+        "stall_green"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 10,
+      "y": 30,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 47,
+      "tags": [
+        "tent"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 15,
+      "y": 30,
+      "width": 7,
+      "height": 5,
+      "standeeBasePx": 54,
+      "tags": [
+        "barn_small"
+      ],
+      "blocks": true
+    },
+    {
+      "x": 22,
+      "y": 30,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 38,
+      "tags": [
+        "mine_gate"
+      ],
+      "blocks": true
+    }
+  ]
+}

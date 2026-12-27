@@ -1,0 +1,41 @@
+{
+  "id": 64,
+  "name": "Grass, meadow, farm road and village path",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 7,
+      "height": 1,
+      "material": "grass"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "width": 3,
+      "height": 1,
+      "material": "dirt"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "width": 8,
+      "height": 6,
+      "material": "dirt"
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "width": 8,
+      "height": 6,
+      "material": "grass"
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "width": 8,
+      "height": 6,
+      "material": "stone"
+    }
+  ]
+}

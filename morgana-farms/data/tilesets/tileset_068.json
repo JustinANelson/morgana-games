@@ -1,0 +1,36 @@
+{
+  "id": 68,
+  "name": "Rugs, mine floor and mine walls",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 3,
+      "height": 1,
+      "material": "wood",
+      "flat": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "width": 4,
+      "height": 1,
+      "material": "dirt"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "width": 2,
+      "height": 1,
+      "material": "stone"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "width": 4,
+      "height": 1,
+      "material": "dirt",
+      "flat": true
+    }
+  ]
+}
