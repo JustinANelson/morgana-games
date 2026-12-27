@@ -1,6 +1,6 @@
 FROM eclipse-temurin:17-jre-alpine
 RUN apk add --no-cache curl unzip
-ARG MORGANA_SDK_URL=https://github.com/JustinANelson/morgana-engine/releases/download/v0.2.1/morgana-sdk-0.2.1.zip
+ARG MORGANA_SDK_URL=https://github.com/JustinANelson/morgana-engine/releases/download/v0.2.2/morgana-sdk-0.2.2.zip
 WORKDIR /opt/morgana
 RUN curl -fsSL "$MORGANA_SDK_URL" -o /tmp/sdk.zip \
     && unzip -q /tmp/sdk.zip -d /tmp/sdk \

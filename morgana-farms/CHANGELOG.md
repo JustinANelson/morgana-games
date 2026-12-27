@@ -1,5 +1,15 @@
 # Morgana Farms changelog
 
+## 2026-12-27: A Talk card
+- **Talk, Shop, Use, Open and Pick up (`game.json` `ui.buttonLabels`, `ui.buttonIcons`, `assets/icons/907..911.png`)**: the touch button by the right thumb is an icon card like the others. Needs a Morgana Engine with `ui.buttonIcons`.
+
+## 2026-12-27: Houses that stay put, a Chat card and a bolder farmer
+Needs a Morgana Engine with `standeeTurns` and `ui.cameraYawSnapDeg` (2026-12-27).
+- **Buildings and furniture (`assets/tilesets/70..76.png`, `data/tilesets/tileset_060..063.json`, `tileset_070..076.json`)**: everything that is not round is drawn from eight sides, so a house no longer seems to turn with the camera. Sheets 60 to 63 did not move, so maps and world objects are unchanged. After a turn the camera settles on the nearest eighth (`game.json` `ui.cameraYawSnapDeg: 45`).
+- **Chat (`game.json` `hud`, `assets/icons/906.png`)**: a Chat card beside Menu replaces the engine's plain text button.
+- **The farmer (`assets/paperdolls/100..120.png`)**: deeper shading in every layer, a shirt under the overalls and the vest, and heavier cloth for both, so light colours no longer look washed out. Every saved appearance choice still works.
+- **Tools (`tools/art/pack_standees.py`)**: also packs the turned views.
+
 ## 2026-12-26: New rugs and mine
 - **Rugs (`assets/tilesets/68.png`, `game.json` `worldObjects`)**: the doormat, Woven Rug and Hearth Rug are redrawn; the Hearth Rug is round, like its bag icon.
 - **The Old Mine (`data/maps/map_008.json`, `data/tilesets/tileset_068.json`)**: faceted earth floor in four variants with scattered pebbles and moss, cut-stone wall faces and violet rock tops. Room sizes, monsters, ore and exits are as before.

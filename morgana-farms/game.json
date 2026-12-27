@@ -174,12 +174,27 @@
         "layout": "classic",
         "camera": "steep",
         "cameraYawDeg": 45,
+        "cameraYawSnapDeg": 45,
         "cameraPerspective": 15,
         "backdropHex": "#86C552",
         "cameraLock": false,
         "mapTransition": "fade",
         "nameRangeTiles": 4,
         "skin": "cozy",
+        "buttonLabels": {
+            "talk": "Talk",
+            "shop": "Shop",
+            "use": "Use",
+            "open": "Open",
+            "loot": "Pick up"
+        },
+        "buttonIcons": {
+            "talk": 907,
+            "shop": 908,
+            "use": 909,
+            "open": 910,
+            "loot": 911
+        },
         "fightOn": "wilds",
         "chatOn": "town",
         "tapToWalkOn": "town",
@@ -633,6 +648,16 @@
                 "width": 56,
                 "height": 58,
                 "tooltip": "Options, controls and everything else"
+            },
+            {
+                "id": "chat_btn",
+                "panel": "daily",
+                "label": "Chat",
+                "action": "open:chat",
+                "icon": 906,
+                "width": 56,
+                "height": 58,
+                "tooltip": "Read the chat and say hello"
             },
             {
                 "id": "dock_bag",

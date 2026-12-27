@@ -1,0 +1,786 @@
+{
+  "id": 75,
+  "name": "The same things seen from 315 degrees",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 9,
+      "height": 7,
+      "standeeBasePx": 75,
+      "tags": [
+        "barn"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "width": 5,
+      "height": 5,
+      "standeeBasePx": 33,
+      "tags": [
+        "silo"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 0,
+      "width": 5,
+      "height": 7,
+      "standeeBasePx": 35,
+      "tags": [
+        "windmill"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "width": 7,
+      "height": 6,
+      "standeeBasePx": 65,
+      "tags": [
+        "farmhouse"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "width": 7,
+      "height": 6,
+      "standeeBasePx": 60,
+      "tags": [
+        "cottage_red"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "width": 7,
+      "height": 6,
+      "standeeBasePx": 60,
+      "tags": [
+        "cottage_teal"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 7,
+      "width": 7,
+      "height": 6,
+      "standeeBasePx": 60,
+      "tags": [
+        "cottage_gold"
+      ]
+    },
+    {
+      "x": 21,
+      "y": 7,
+      "width": 6,
+      "height": 5,
+      "standeeBasePx": 52,
+      "tags": [
+        "cabin"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "width": 8,
+      "height": 6,
+      "standeeBasePx": 66,
+      "tags": [
+        "bakery"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 13,
+      "width": 8,
+      "height": 6,
+      "standeeBasePx": 66,
+      "tags": [
+        "workshop"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 13,
+      "width": 9,
+      "height": 8,
+      "standeeBasePx": 73,
+      "tags": [
+        "inn"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 21,
+      "width": 9,
+      "height": 8,
+      "standeeBasePx": 73,
+      "tags": [
+        "market_hall"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 21,
+      "width": 7,
+      "height": 7,
+      "standeeBasePx": 59,
+      "tags": [
+        "chapel"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 21,
+      "width": 7,
+      "height": 5,
+      "standeeBasePx": 58,
+      "tags": [
+        "greenhouse"
+      ]
+    },
+    {
+      "x": 23,
+      "y": 21,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 37,
+      "tags": [
+        "coop"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 29,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 45,
+      "tags": [
+        "stall_red"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 29,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 45,
+      "tags": [
+        "stall_green"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 29,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 47,
+      "tags": [
+        "tent"
+      ]
+    },
+    {
+      "x": 15,
+      "y": 29,
+      "width": 7,
+      "height": 5,
+      "standeeBasePx": 53,
+      "tags": [
+        "barn_small"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 29,
+      "width": 6,
+      "height": 4,
+      "standeeBasePx": 38,
+      "tags": [
+        "mine_gate"
+      ]
+    },
+    {
+      "x": 28,
+      "y": 29,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "hedge"
+      ]
+    },
+    {
+      "x": 30,
+      "y": 29,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 18,
+      "tags": [
+        "log"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 17,
+      "tags": [
+        "hay_round"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 17,
+      "tags": [
+        "barrels"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crate"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "crate_harvest"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 34,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 22,
+      "tags": [
+        "shipping_bin"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "chest"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 34,
+      "width": 1,
+      "height": 1,
+      "standeeBasePx": 9,
+      "tags": [
+        "fence_ew"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 10,
+      "tags": [
+        "fence_ns"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 34,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 13,
+      "tags": [
+        "sign"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 34,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 22,
+      "tags": [
+        "deed_post"
+      ]
+    },
+    {
+      "x": 21,
+      "y": 34,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 28,
+      "tags": [
+        "notice_board"
+      ]
+    },
+    {
+      "x": 25,
+      "y": 34,
+      "width": 4,
+      "height": 4,
+      "standeeBasePx": 34,
+      "tags": [
+        "well"
+      ]
+    },
+    {
+      "x": 29,
+      "y": 34,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "wagon"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 38,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 29,
+      "tags": [
+        "tractor"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 38,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 20,
+      "tags": [
+        "flag_red"
+      ]
+    },
+    {
+      "x": 7,
+      "y": 38,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 20,
+      "tags": [
+        "flag_blue"
+      ]
+    },
+    {
+      "x": 10,
+      "y": 38,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 16,
+      "tags": [
+        "scarecrow"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 38,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "farm_stand"
+      ]
+    },
+    {
+      "x": 17,
+      "y": 38,
+      "width": 3,
+      "height": 2,
+      "standeeBasePx": 22,
+      "tags": [
+        "market_counter"
+      ]
+    },
+    {
+      "x": 20,
+      "y": 38,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 16,
+      "tags": [
+        "trough"
+      ]
+    },
+    {
+      "x": 22,
+      "y": 38,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "beehive"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 38,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 20,
+      "tags": [
+        "oven"
+      ]
+    },
+    {
+      "x": 27,
+      "y": 38,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 17,
+      "tags": [
+        "wheelbarrow"
+      ]
+    },
+    {
+      "x": 29,
+      "y": 38,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "bench"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 41,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 11,
+      "tags": [
+        "planter"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 41,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 31,
+      "tags": [
+        "livestock_pen"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 41,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 36,
+      "tags": [
+        "small_barn_small"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 41,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 25,
+      "tags": [
+        "small_coop"
+      ]
+    },
+    {
+      "x": 14,
+      "y": 41,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 44,
+      "tags": [
+        "small_farmhouse"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 41,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 41,
+      "tags": [
+        "small_cottage_red"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 41,
+      "width": 6,
+      "height": 5,
+      "standeeBasePx": 50,
+      "tags": [
+        "small_inn"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 46,
+      "width": 4,
+      "height": 5,
+      "standeeBasePx": 24,
+      "tags": [
+        "small_windmill"
+      ]
+    },
+    {
+      "x": 4,
+      "y": 46,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 23,
+      "tags": [
+        "small_mine_gate"
+      ]
+    },
+    {
+      "x": 8,
+      "y": 46,
+      "width": 5,
+      "height": 4,
+      "standeeBasePx": 39,
+      "tags": [
+        "small_greenhouse"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 46,
+      "width": 4,
+      "height": 3,
+      "standeeBasePx": 32,
+      "tags": [
+        "small_tent"
+      ]
+    },
+    {
+      "x": 17,
+      "y": 46,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 10,
+      "tags": [
+        "preserves_jar"
+      ]
+    },
+    {
+      "x": 19,
+      "y": 46,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 10,
+      "tags": [
+        "preserves_jar_working"
+      ]
+    },
+    {
+      "x": 21,
+      "y": 46,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 10,
+      "tags": [
+        "preserves_jar_ready"
+      ]
+    },
+    {
+      "x": 23,
+      "y": 46,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "cheese_press"
+      ]
+    },
+    {
+      "x": 25,
+      "y": 46,
+      "width": 2,
+      "height": 3,
+      "standeeBasePx": 15,
+      "tags": [
+        "cheese_press_working"
+      ]
+    },
+    {
+      "x": 27,
+      "y": 46,
+      "width": 2,
+      "height": 3,
+      "standeeBasePx": 15,
+      "tags": [
+        "cheese_press_ready"
+      ]
+    },
+    {
+      "x": 29,
+      "y": 46,
+      "width": 3,
+      "height": 2,
+      "standeeBasePx": 15,
+      "tags": [
+        "loom"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 51,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 15,
+      "tags": [
+        "loom_working"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 51,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 15,
+      "tags": [
+        "loom_ready"
+      ]
+    },
+    {
+      "x": 6,
+      "y": 51,
+      "width": 3,
+      "height": 2,
+      "standeeBasePx": 19,
+      "tags": [
+        "bed"
+      ]
+    },
+    {
+      "x": 9,
+      "y": 51,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 16,
+      "tags": [
+        "table"
+      ]
+    },
+    {
+      "x": 11,
+      "y": 51,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 8,
+      "tags": [
+        "chair"
+      ]
+    },
+    {
+      "x": 13,
+      "y": 51,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 17,
+      "tags": [
+        "bookshelf"
+      ]
+    },
+    {
+      "x": 16,
+      "y": 51,
+      "width": 2,
+      "height": 2,
+      "standeeBasePx": 14,
+      "tags": [
+        "clock"
+      ]
+    },
+    {
+      "x": 18,
+      "y": 51,
+      "width": 3,
+      "height": 2,
+      "standeeBasePx": 17,
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "x": 21,
+      "y": 51,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 28,
+      "tags": [
+        "wall_back"
+      ]
+    },
+    {
+      "x": 24,
+      "y": 51,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 28,
+      "tags": [
+        "wall_back_window"
+      ]
+    },
+    {
+      "x": 27,
+      "y": 51,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 15,
+      "tags": [
+        "wall_side"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 54,
+      "width": 3,
+      "height": 3,
+      "standeeBasePx": 15,
+      "tags": [
+        "wall_side_window"
+      ]
+    },
+    {
+      "x": 3,
+      "y": 54,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 4,
+      "tags": [
+        "sill_front"
+      ]
+    },
+    {
+      "x": 5,
+      "y": 54,
+      "width": 2,
+      "height": 1,
+      "standeeBasePx": 15,
+      "tags": [
+        "sill_side"
+      ]
+    }
+  ]
+}

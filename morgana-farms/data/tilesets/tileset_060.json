@@ -11,7 +11,44 @@
       "tags": [
         "barn"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "tilesetId": 74,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 0
+        }
+      ]
     },
     {
       "x": 9,
@@ -22,7 +59,44 @@
       "tags": [
         "silo"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 7,
+          "y": 0
+        },
+        {
+          "tilesetId": 71,
+          "x": 9,
+          "y": 0
+        },
+        {
+          "tilesetId": 72,
+          "x": 7,
+          "y": 0
+        },
+        {
+          "tilesetId": 73,
+          "x": 9,
+          "y": 0
+        },
+        {
+          "tilesetId": 74,
+          "x": 7,
+          "y": 0
+        },
+        {
+          "tilesetId": 75,
+          "x": 9,
+          "y": 0
+        },
+        {
+          "tilesetId": 76,
+          "x": 7,
+          "y": 0
+        }
+      ]
     },
     {
       "x": 14,
@@ -33,7 +107,44 @@
       "tags": [
         "windmill"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 12,
+          "y": 0
+        },
+        {
+          "tilesetId": 71,
+          "x": 14,
+          "y": 0
+        },
+        {
+          "tilesetId": 72,
+          "x": 12,
+          "y": 0
+        },
+        {
+          "tilesetId": 73,
+          "x": 14,
+          "y": 0
+        },
+        {
+          "tilesetId": 74,
+          "x": 12,
+          "y": 0
+        },
+        {
+          "tilesetId": 75,
+          "x": 14,
+          "y": 0
+        },
+        {
+          "tilesetId": 76,
+          "x": 12,
+          "y": 0
+        }
+      ]
     },
     {
       "x": 19,
@@ -44,7 +155,44 @@
       "tags": [
         "farmhouse"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 18,
+          "y": 0
+        },
+        {
+          "tilesetId": 71,
+          "x": 19,
+          "y": 0
+        },
+        {
+          "tilesetId": 72,
+          "x": 18,
+          "y": 0
+        },
+        {
+          "tilesetId": 73,
+          "x": 19,
+          "y": 0
+        },
+        {
+          "tilesetId": 74,
+          "x": 18,
+          "y": 0
+        },
+        {
+          "tilesetId": 75,
+          "x": 19,
+          "y": 0
+        },
+        {
+          "tilesetId": 76,
+          "x": 18,
+          "y": 0
+        }
+      ]
     },
     {
       "x": 0,
@@ -55,7 +203,44 @@
       "tags": [
         "cottage_red"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 25,
+          "y": 0
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 7
+        },
+        {
+          "tilesetId": 72,
+          "x": 24,
+          "y": 0
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 7
+        },
+        {
+          "tilesetId": 74,
+          "x": 24,
+          "y": 0
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 7
+        },
+        {
+          "tilesetId": 76,
+          "x": 24,
+          "y": 0
+        }
+      ]
     },
     {
       "x": 7,
@@ -66,7 +251,44 @@
       "tags": [
         "cottage_teal"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 0,
+          "y": 7
+        },
+        {
+          "tilesetId": 71,
+          "x": 7,
+          "y": 7
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 7
+        },
+        {
+          "tilesetId": 73,
+          "x": 7,
+          "y": 7
+        },
+        {
+          "tilesetId": 74,
+          "x": 0,
+          "y": 7
+        },
+        {
+          "tilesetId": 75,
+          "x": 7,
+          "y": 7
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 7
+        }
+      ]
     },
     {
       "x": 14,
@@ -77,7 +299,44 @@
       "tags": [
         "cottage_gold"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 7,
+          "y": 7
+        },
+        {
+          "tilesetId": 71,
+          "x": 14,
+          "y": 7
+        },
+        {
+          "tilesetId": 72,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "tilesetId": 73,
+          "x": 14,
+          "y": 7
+        },
+        {
+          "tilesetId": 74,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "tilesetId": 75,
+          "x": 14,
+          "y": 7
+        },
+        {
+          "tilesetId": 76,
+          "x": 6,
+          "y": 7
+        }
+      ]
     },
     {
       "x": 21,
@@ -88,7 +347,44 @@
       "tags": [
         "cabin"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 14,
+          "y": 7
+        },
+        {
+          "tilesetId": 71,
+          "x": 21,
+          "y": 7
+        },
+        {
+          "tilesetId": 72,
+          "x": 12,
+          "y": 7
+        },
+        {
+          "tilesetId": 73,
+          "x": 21,
+          "y": 7
+        },
+        {
+          "tilesetId": 74,
+          "x": 12,
+          "y": 7
+        },
+        {
+          "tilesetId": 75,
+          "x": 21,
+          "y": 7
+        },
+        {
+          "tilesetId": 76,
+          "x": 12,
+          "y": 7
+        }
+      ]
     },
     {
       "x": 0,
@@ -99,7 +395,44 @@
       "tags": [
         "bakery"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 20,
+          "y": 7
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 13
+        },
+        {
+          "tilesetId": 72,
+          "x": 17,
+          "y": 7
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 13
+        },
+        {
+          "tilesetId": 74,
+          "x": 18,
+          "y": 7
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 13
+        },
+        {
+          "tilesetId": 76,
+          "x": 17,
+          "y": 7
+        }
+      ]
     },
     {
       "x": 8,
@@ -110,7 +443,44 @@
       "tags": [
         "workshop"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 26,
+          "y": 7
+        },
+        {
+          "tilesetId": 71,
+          "x": 8,
+          "y": 13
+        },
+        {
+          "tilesetId": 72,
+          "x": 24,
+          "y": 7
+        },
+        {
+          "tilesetId": 73,
+          "x": 8,
+          "y": 13
+        },
+        {
+          "tilesetId": 74,
+          "x": 24,
+          "y": 7
+        },
+        {
+          "tilesetId": 75,
+          "x": 8,
+          "y": 13
+        },
+        {
+          "tilesetId": 76,
+          "x": 24,
+          "y": 7
+        }
+      ]
     },
     {
       "x": 16,
@@ -121,7 +491,44 @@
       "tags": [
         "inn"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 0,
+          "y": 13
+        },
+        {
+          "tilesetId": 71,
+          "x": 16,
+          "y": 13
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 13
+        },
+        {
+          "tilesetId": 73,
+          "x": 16,
+          "y": 13
+        },
+        {
+          "tilesetId": 74,
+          "x": 0,
+          "y": 13
+        },
+        {
+          "tilesetId": 75,
+          "x": 16,
+          "y": 13
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 13
+        }
+      ]
     },
     {
       "x": 0,
@@ -132,7 +539,44 @@
       "tags": [
         "market_hall"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 8,
+          "y": 13
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 21
+        },
+        {
+          "tilesetId": 72,
+          "x": 7,
+          "y": 13
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 21
+        },
+        {
+          "tilesetId": 74,
+          "x": 7,
+          "y": 13
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 21
+        },
+        {
+          "tilesetId": 76,
+          "x": 7,
+          "y": 13
+        }
+      ]
     },
     {
       "x": 9,
@@ -143,7 +587,44 @@
       "tags": [
         "chapel"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 16,
+          "y": 13
+        },
+        {
+          "tilesetId": 71,
+          "x": 9,
+          "y": 21
+        },
+        {
+          "tilesetId": 72,
+          "x": 14,
+          "y": 13
+        },
+        {
+          "tilesetId": 73,
+          "x": 9,
+          "y": 21
+        },
+        {
+          "tilesetId": 74,
+          "x": 14,
+          "y": 13
+        },
+        {
+          "tilesetId": 75,
+          "x": 9,
+          "y": 21
+        },
+        {
+          "tilesetId": 76,
+          "x": 14,
+          "y": 13
+        }
+      ]
     },
     {
       "x": 16,
@@ -154,7 +635,44 @@
       "tags": [
         "greenhouse"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 22,
+          "y": 13
+        },
+        {
+          "tilesetId": 71,
+          "x": 16,
+          "y": 21
+        },
+        {
+          "tilesetId": 72,
+          "x": 20,
+          "y": 13
+        },
+        {
+          "tilesetId": 73,
+          "x": 16,
+          "y": 21
+        },
+        {
+          "tilesetId": 74,
+          "x": 20,
+          "y": 13
+        },
+        {
+          "tilesetId": 75,
+          "x": 16,
+          "y": 21
+        },
+        {
+          "tilesetId": 76,
+          "x": 20,
+          "y": 13
+        }
+      ]
     },
     {
       "x": 23,
@@ -165,7 +683,44 @@
       "tags": [
         "coop"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 0,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 23,
+          "y": 21
+        },
+        {
+          "tilesetId": 72,
+          "x": 26,
+          "y": 13
+        },
+        {
+          "tilesetId": 73,
+          "x": 23,
+          "y": 21
+        },
+        {
+          "tilesetId": 74,
+          "x": 26,
+          "y": 13
+        },
+        {
+          "tilesetId": 75,
+          "x": 23,
+          "y": 21
+        },
+        {
+          "tilesetId": 76,
+          "x": 26,
+          "y": 13
+        }
+      ]
     },
     {
       "x": 0,
@@ -176,7 +731,44 @@
       "tags": [
         "stall_red"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 5,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 29
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 21
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 29
+        },
+        {
+          "tilesetId": 74,
+          "x": 0,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 29
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 21
+        }
+      ]
     },
     {
       "x": 5,
@@ -187,7 +779,44 @@
       "tags": [
         "stall_green"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 9,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 5,
+          "y": 29
+        },
+        {
+          "tilesetId": 72,
+          "x": 5,
+          "y": 21
+        },
+        {
+          "tilesetId": 73,
+          "x": 5,
+          "y": 29
+        },
+        {
+          "tilesetId": 74,
+          "x": 4,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 5,
+          "y": 29
+        },
+        {
+          "tilesetId": 76,
+          "x": 5,
+          "y": 21
+        }
+      ]
     },
     {
       "x": 10,
@@ -198,7 +827,44 @@
       "tags": [
         "tent"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 13,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 10,
+          "y": 29
+        },
+        {
+          "tilesetId": 72,
+          "x": 10,
+          "y": 21
+        },
+        {
+          "tilesetId": 73,
+          "x": 10,
+          "y": 29
+        },
+        {
+          "tilesetId": 74,
+          "x": 8,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 10,
+          "y": 29
+        },
+        {
+          "tilesetId": 76,
+          "x": 10,
+          "y": 21
+        }
+      ]
     },
     {
       "x": 15,
@@ -209,7 +875,44 @@
       "tags": [
         "barn_small"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 17,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 15,
+          "y": 29
+        },
+        {
+          "tilesetId": 72,
+          "x": 14,
+          "y": 21
+        },
+        {
+          "tilesetId": 73,
+          "x": 15,
+          "y": 29
+        },
+        {
+          "tilesetId": 74,
+          "x": 12,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 15,
+          "y": 29
+        },
+        {
+          "tilesetId": 76,
+          "x": 14,
+          "y": 21
+        }
+      ]
     },
     {
       "x": 22,
@@ -220,7 +923,44 @@
       "tags": [
         "mine_gate"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 23,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 22,
+          "y": 29
+        },
+        {
+          "tilesetId": 72,
+          "x": 19,
+          "y": 21
+        },
+        {
+          "tilesetId": 73,
+          "x": 22,
+          "y": 29
+        },
+        {
+          "tilesetId": 74,
+          "x": 18,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 22,
+          "y": 29
+        },
+        {
+          "tilesetId": 76,
+          "x": 19,
+          "y": 21
+        }
+      ]
     }
   ]
 }

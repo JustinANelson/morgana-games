@@ -11,7 +11,44 @@
       "tags": [
         "hay_round"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 30,
+          "y": 21
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 30,
+          "y": 21
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 27,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 30,
+          "y": 21
+        }
+      ]
     },
     {
       "x": 2,
@@ -44,7 +81,44 @@
       "tags": [
         "barrels"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 0,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 2,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 2,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 29,
+          "y": 20
+        },
+        {
+          "tilesetId": 75,
+          "x": 2,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 9,
@@ -55,7 +129,44 @@
       "tags": [
         "crate"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 2,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 5,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 3,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 4,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 0,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 4,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 2,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 11,
@@ -66,7 +177,44 @@
       "tags": [
         "crate_harvest"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 4,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 7,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 5,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 6,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 2,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 6,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 4,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 13,
@@ -77,7 +225,44 @@
       "tags": [
         "shipping_bin"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 6,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 9,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 7,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 8,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 4,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 8,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 6,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 16,
@@ -88,7 +273,44 @@
       "tags": [
         "chest"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 8,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 12,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 10,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 11,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 7,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 11,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 9,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 18,
@@ -99,7 +321,44 @@
       "tags": [
         "fence_ew"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 10,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 14,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 12,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 13,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 9,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 13,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 11,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 20,
@@ -110,7 +369,44 @@
       "tags": [
         "fence_ns"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 11,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 15,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 14,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 15,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 10,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 14,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 13,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 21,
@@ -132,7 +428,44 @@
       "tags": [
         "sign"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 13,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 17,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 15,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 16,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 12,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 16,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 14,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 24,
@@ -143,7 +476,44 @@
       "tags": [
         "deed_post"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 15,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 19,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 18,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 18,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 14,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 18,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 16,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 27,
@@ -154,7 +524,44 @@
       "tags": [
         "notice_board"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 17,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 22,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 21,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 21,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 16,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 21,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 19,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 0,
@@ -176,7 +583,44 @@
       "tags": [
         "well"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 20,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 26,
+          "y": 34
+        },
+        {
+          "tilesetId": 72,
+          "x": 25,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 25,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 19,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 25,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 23,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 7,
@@ -187,7 +631,44 @@
       "tags": [
         "wagon"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 24,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 29,
+          "y": 26
+        },
+        {
+          "tilesetId": 73,
+          "x": 29,
+          "y": 34
+        },
+        {
+          "tilesetId": 74,
+          "x": 23,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 29,
+          "y": 34
+        },
+        {
+          "tilesetId": 76,
+          "x": 27,
+          "y": 26
+        }
+      ]
     },
     {
       "x": 10,
@@ -198,7 +679,44 @@
       "tags": [
         "tractor"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 26,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 3,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 25,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 14,
@@ -209,7 +727,44 @@
       "tags": [
         "flag_red"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 29,
+          "y": 26
+        },
+        {
+          "tilesetId": 71,
+          "x": 6,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 4,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 3,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 28,
+          "y": 24
+        },
+        {
+          "tilesetId": 75,
+          "x": 4,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 4,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 17,
@@ -220,7 +775,44 @@
       "tags": [
         "flag_blue"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 0,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 9,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 7,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 6,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 0,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 7,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 7,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 20,
@@ -231,7 +823,44 @@
       "tags": [
         "scarecrow"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 3,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 12,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 10,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 9,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 3,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 10,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 10,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 23,
@@ -264,7 +893,44 @@
       "tags": [
         "farm_stand"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 6,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 15,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 13,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 12,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 6,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 13,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 13,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 28,
@@ -275,7 +941,44 @@
       "tags": [
         "market_counter"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 9,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 18,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 17,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 16,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 9,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 17,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 17,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 0,
@@ -286,7 +989,44 @@
       "tags": [
         "trough"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 11,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 21,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 20,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 19,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 11,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 20,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 20,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 2,
@@ -297,7 +1037,44 @@
       "tags": [
         "beehive"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 12,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 23,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 22,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 21,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 12,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 22,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 22,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 4,
@@ -308,7 +1085,44 @@
       "tags": [
         "oven"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 14,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 25,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 24,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 23,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 14,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 24,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 24,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 7,
@@ -330,7 +1144,44 @@
       "tags": [
         "wheelbarrow"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 17,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 28,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 26,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 26,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 17,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 27,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 27,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 11,
@@ -352,7 +1203,44 @@
       "tags": [
         "bench"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 19,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 30,
+          "y": 38
+        },
+        {
+          "tilesetId": 72,
+          "x": 28,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 28,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 19,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 29,
+          "y": 38
+        },
+        {
+          "tilesetId": 76,
+          "x": 29,
+          "y": 29
+        }
+      ]
     },
     {
       "x": 17,
@@ -363,7 +1251,44 @@
       "tags": [
         "planter"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 20,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 0,
+          "y": 41
+        },
+        {
+          "tilesetId": 72,
+          "x": 30,
+          "y": 29
+        },
+        {
+          "tilesetId": 73,
+          "x": 30,
+          "y": 38
+        },
+        {
+          "tilesetId": 74,
+          "x": 21,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 0,
+          "y": 41
+        },
+        {
+          "tilesetId": 76,
+          "x": 0,
+          "y": 32
+        }
+      ]
     },
     {
       "x": 19,
@@ -374,7 +1299,44 @@
       "tags": [
         "livestock_pen"
       ],
-      "blocks": true
+      "blocks": true,
+      "standeeTurns": [
+        {
+          "tilesetId": 70,
+          "x": 21,
+          "y": 30
+        },
+        {
+          "tilesetId": 71,
+          "x": 2,
+          "y": 41
+        },
+        {
+          "tilesetId": 72,
+          "x": 0,
+          "y": 32
+        },
+        {
+          "tilesetId": 73,
+          "x": 0,
+          "y": 41
+        },
+        {
+          "tilesetId": 74,
+          "x": 22,
+          "y": 28
+        },
+        {
+          "tilesetId": 75,
+          "x": 2,
+          "y": 41
+        },
+        {
+          "tilesetId": 76,
+          "x": 2,
+          "y": 32
+        }
+      ]
     }
   ]
 }
