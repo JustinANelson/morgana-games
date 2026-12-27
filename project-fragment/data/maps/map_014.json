@@ -338,14 +338,14 @@
         {
             "slotIndex": 0,
             "npcId": 20,
-            "spawnX": 8,
+            "spawnX": 15,
             "spawnY": 5,
             "respawnTicks": 0
         },
         {
             "slotIndex": 1,
             "npcId": 20,
-            "spawnX": 9,
+            "spawnX": 17,
             "spawnY": 9,
             "respawnTicks": 0
         }

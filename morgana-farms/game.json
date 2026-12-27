@@ -650,6 +650,26 @@
                 "height": 18,
                 "color": "#FDE047",
                 "tooltip": "Valley Collection discoveries (/collection or Journal)."
+            },
+            {
+                "id": "starter_goal",
+                "panel": "almanac",
+                "source": "var:starter_step",
+                "label": "Goal: ",
+                "style": "text",
+                "width": 170,
+                "height": 18,
+                "color": "#86EFAC",
+                "showWhen": "var:starter_step<6",
+                "valueNames": [
+                    "1. Talk to Barnaby/Maud",
+                    "2. Go East -> Use Deed",
+                    "3. Till & Plant a Seed",
+                    "4. Water Your Crop",
+                    "5. Ship / Greenhouse",
+                    "6. Help a Villager"
+                ],
+                "tooltip": "Your next step in the First Week Starter Guide (/guide)."
             }
         ]
     },
@@ -669,7 +689,9 @@
         },
         "anchor": "bottom_center",
         "paperdollingV2": true,
-        "scales": {},
+        "scales": {
+            "15": 0.78
+        },
         "uiHeights": {
             "1": 52,
             "2": 52,
@@ -681,7 +703,7 @@
             "8": 24,
             "9": 44,
             "10": 42,
-            "15": 44,
+            "15": 34,
             "16": 40
         }
     },
@@ -709,12 +731,6 @@
     "onboarding": {
         "defaults": false,
         "tips": [
-            {
-                "id": "welcome",
-                "trigger": "WELCOME",
-                "title": "Welcome Home to Thistledown!",
-                "text": "Say hi to Barnaby & Elder Maud in the Square, then head east to Homestead Row! Follow the glowing tile highlight to till with your hoe, plant your seeds, water them, and harvest whenever a golden ! bubble pops up. Type /welcome anytime for your starter guide."
-            },
             {
                 "id": "ship",
                 "trigger": "LEVEL",

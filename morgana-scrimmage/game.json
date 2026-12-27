@@ -439,7 +439,7 @@
         "id": "welcome",
         "trigger": "WELCOME",
         "title": "Welcome to Aegis Hub",
-        "text": "1. Talk to Commander Kira for a contract. 2. Walk into the Drop-Pod at the north end to start a run. 3. Clear the sector, beat its boss, pick an upgrade, then go deeper or extract with your loot. Talk with {key:INTERACT} or by tapping someone."
+        "text": "1. Talk to Commander Kira for a contract. 2. Walk into the Drop-Pod north to deploy. Controls: WASD move, Arrow keys or Mouse aim & shoot, Space/Shift dash, 1-4 abilities. Talk with {key:INTERACT} or tap."
       },
       {
         "id": "gear",

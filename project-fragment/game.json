@@ -184,7 +184,7 @@
         "wildsLabel": "COMBAT SECTOR",
         "ghostTitle": "SIGNAL LOST",
         "ghostText": "Wait for ally Revive or return to safe zone.",
-        "ghostReturnButton": "gate_out",
+        "ghostReturnButton": "release_ghost",
         "menu": {
             "labels": {
                 "heading_character": "// DIVER",
@@ -1187,7 +1187,7 @@
             {
                 "id": "party_roster",
                 "panel": "fragment",
-                "label": "Companions",
+                "label": "Allies",
                 "action": "command:/companions",
                 "color": "#0284C7",
                 "showWhen": "town",
@@ -1233,6 +1233,15 @@
                 "showWhen": "combat",
                 "menu": true,
                 "tooltip": "Extract safely back to Nullgate Plaza from any Field or Dungeon."
+            },
+            {
+                "id": "release_ghost",
+                "panel": "fragment",
+                "label": "Respawn",
+                "action": "command:/release",
+                "color": "#38BDF8",
+                "showWhen": "vital:hp<1",
+                "tooltip": "Respawn safely at full HP."
             },
             {
                 "id": "boons_menu",

@@ -3,7 +3,7 @@
 
 local PIG_NPC = 14
 local DOG_NPC = 15
-local SQUARE_MAP, DOG_X, DOG_Y = 1, 22, 16
+local SQUARE_MAP, DOG_X, DOG_Y = 1, 21, 18
 local PEN_MAP, PIG_X, PIG_Y = 4, 32, 14
 local HOMESTEAD_MAP = 2
 local COLLAR_ITEM = 156
